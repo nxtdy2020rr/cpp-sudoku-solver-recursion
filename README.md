@@ -1,0 +1,9 @@
+# cpp-sudoku-solver-recursion - Shared Open Source Project - Open-Source Project
+Backtracking Sudoku layout matrix puzzle solver.
+Compile: `g++ src/solver.cpp -o solver`
+
+---
+*Maintained and deployed by the cpp-sudoku-solver-recursion team.*
+
+---
+*Released under the MIT License by Sassywow.*
