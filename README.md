@@ -7,3 +7,6 @@ Compile: `g++ src/solver.cpp -o solver`
 
 ---
 *Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by AlexanderAM1231.*
