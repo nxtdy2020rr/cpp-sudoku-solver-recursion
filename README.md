@@ -10,3 +10,6 @@ Compile: `g++ src/solver.cpp -o solver`
 
 ---
 *Released under the MIT License by AlexanderAM1231.*
+
+---
+*Released under the MIT License by alibasit-lgtm4.*
